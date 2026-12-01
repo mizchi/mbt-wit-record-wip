@@ -1,0 +1,20 @@
+import {
+  "local/demo/gen/world/app" @app,
+}
+
+warnings = "-44"
+
+pkgtype(kind: "foreign_library")
+
+options(
+  link: {
+    "wasm": {
+      "export-memory-name": "memory",
+      "heap-start-address": 16,
+      "exports": [
+        "mbt_ffi_cabi_realloc:cabi_realloc",
+        "wasmExportAdd:add"
+      ],
+    },
+  },
+)
