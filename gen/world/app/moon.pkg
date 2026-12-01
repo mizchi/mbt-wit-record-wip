@@ -1,0 +1,5 @@
+import {
+  "local/demo/world/app" @app,
+}
+
+warnings = "-44"
